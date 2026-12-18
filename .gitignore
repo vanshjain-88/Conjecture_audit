@@ -1,0 +1,7 @@
+tools/
+data/cache/*
+results/tmp*
+results/rbh.err
+results/rbh_*.fa
+results/*.log
+__pycache__/

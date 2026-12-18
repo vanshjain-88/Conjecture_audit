@@ -1,0 +1,380 @@
+>Feature ref|NC_086323.1|
+71350	49312	gene
+			gene	CBX6
+			gene_desc	chromobox 6
+			db_xref	GeneID:134568092
+71350	71274	mRNA
+62751	62708
+52903	52838
+52249	52183
+51011	49312
+			product	chromobox 6
+			transcript_id	ref|XM_063426383.1|
+			gene	CBX6
+			db_xref	GeneID:134568092
+71342	71274	CDS
+62751	62708
+52903	52838
+52249	52183
+51011	50166
+			product	chromobox protein homolog 6
+			protein_id	ref|XP_063282453.1|
+			gene	CBX6
+			db_xref	GeneID:134568092
+126852	113200	gene
+			gene	CBX7
+			gene_desc	chromobox 7
+			db_xref	GeneID:134568093
+126852	126386	mRNA
+124577	124534
+119460	119395
+116907	116841
+114606	114252
+113455	113200
+			product	chromobox 7, transcript variant X2
+			transcript_id	ref|XM_063426386.1|
+			gene	CBX7
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568093
+126852	126386	mRNA
+124577	124534
+123955	123842
+119460	119395
+116907	116841
+114606	114252
+113455	113200
+			product	chromobox 7, transcript variant X1
+			transcript_id	ref|XM_063426385.1|
+			gene	CBX7
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568093
+126595	126386	CDS
+124577	124534
+119460	119395
+116907	116841
+114606	114252
+113455	113298
+			product	chromobox protein homolog 7 isoform X2
+			protein_id	ref|XP_063282456.1|
+			gene	CBX7
+			db_xref	GeneID:134568093
+126595	126386	CDS
+124577	124534
+123955	123842
+119460	119395
+116907	116841
+114606	114252
+113455	113298
+			product	chromobox protein homolog 7 isoform X1
+			protein_id	ref|XP_063282455.1|
+			gene	CBX7
+			db_xref	GeneID:134568093
+232745	231934	gene
+			gene	LOC134568763
+			gene_desc	ran-specific GTPase-activating protein-like
+			pseudo
+			db_xref	GeneID:134568763
+232745	231934	exon
+			gene	LOC134568763
+			db_xref	GeneID:134568763
+339808	322246	gene
+			gene	PDGFB
+			gene_desc	platelet derived growth factor subunit B
+			db_xref	GeneID:134568764
+339808	339416	mRNA
+334389	334293
+327785	327693
+326595	326402
+324183	324036
+323902	323728
+323079	322246
+			product	platelet derived growth factor subunit B
+			transcript_id	ref|XM_063427425.1|
+			gene	PDGFB
+			db_xref	GeneID:134568764
+339475	339416	CDS
+334389	334293
+327785	327693
+326595	326402
+324183	324036
+323902	323766
+			product	platelet-derived growth factor subunit B
+			protein_id	ref|XP_063283495.1|
+			gene	PDGFB
+			db_xref	GeneID:134568764
+598329	591690	gene
+			gene	RPL3
+			gene_desc	ribosomal protein L3
+			db_xref	GeneID:134568094
+598329	598259	mRNA
+597281	597089
+595898	595730
+595445	595310
+594453	594267
+593809	593649
+593546	593445
+592397	592302
+592068	591949
+591804	591690
+			product	ribosomal protein L3
+			transcript_id	ref|XM_063426387.1|
+			gene	RPL3
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568094
+598261	598259	CDS
+597281	597089
+595898	595730
+595445	595310
+594453	594267
+593809	593649
+593546	593445
+592397	592302
+592068	591949
+591804	591760
+			product	large ribosomal subunit protein uL3
+			protein_id	ref|XP_063282457.1|
+			gene	RPL3
+			db_xref	GeneID:134568094
+592788	592700	gene
+			gene	LOC134570048
+			gene_desc	small nucleolar RNA U83B
+			db_xref	GeneID:134570048
+592788	592700	ncRNA
+			ncRNA_class	snoRNA
+			product	small nucleolar RNA U83B
+			transcript_id	ref|XR_010084700.1|
+			gene	LOC134570048
+			inference	COORDINATES: nucleotide motif:Rfam:14.6:RF00593
+			inference	COORDINATES: profile:INFERNAL:1.1.5
+			db_xref	GeneID:134570048
+			db_xref	RFAM:RF00593
+593980	593888	gene
+			gene	LOC134570047
+			gene_desc	small nucleolar RNA U83B
+			db_xref	GeneID:134570047
+593980	593888	ncRNA
+			ncRNA_class	snoRNA
+			product	small nucleolar RNA U83B
+			transcript_id	ref|XR_010084699.1|
+			gene	LOC134570047
+			inference	COORDINATES: nucleotide motif:Rfam:14.6:RF00593
+			inference	COORDINATES: profile:INFERNAL:1.1.5
+			db_xref	GeneID:134570047
+			db_xref	RFAM:RF00593
+598431	603857	gene
+			gene	DHX8
+			gene_desc	DEAH-box helicase 8
+			db_xref	GeneID:134568095
+598431	603857	mRNA
+			product	DEAH-box helicase 8
+			transcript_id	ref|XM_063426388.1|
+			gene	DHX8
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568095
+598561	602112	CDS
+			product	ATP-dependent RNA helicase DHX8
+			protein_id	ref|XP_063282458.1|
+			gene	DHX8
+			db_xref	GeneID:134568095
+628877	662046	gene
+			gene	SYNGR1
+			gene_desc	synaptogyrin 1
+			db_xref	GeneID:134568096
+628877	629426	mRNA
+656928	657165
+657867	658012
+660982	662046
+			product	synaptogyrin 1, transcript variant X1
+			transcript_id	ref|XM_063426389.1|
+			gene	SYNGR1
+			db_xref	GeneID:134568096
+628877	629426	mRNA
+656928	657165
+657867	658012
+658336	658810
+			product	synaptogyrin 1, transcript variant X2
+			transcript_id	ref|XM_063426390.1|
+			gene	SYNGR1
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568096
+629328	629426	CDS
+656928	657165
+657867	658012
+660982	661194
+			product	synaptogyrin-1 isoform X1
+			protein_id	ref|XP_063282459.1|
+			gene	SYNGR1
+			db_xref	GeneID:134568096
+629328	629426	CDS
+656928	657165
+657867	658012
+658336	658434
+			product	synaptogyrin-1 isoform X2
+			protein_id	ref|XP_063282460.1|
+			gene	SYNGR1
+			db_xref	GeneID:134568096
+669989	672248	gene
+			gene	LOC134568765
+			gene_desc	uncharacterized LOC134568765
+			db_xref	GeneID:134568765
+669989	671305	ncRNA
+671619	672248
+			ncRNA_class	lncRNA
+			product	uncharacterized LOC134568765
+			transcript_id	ref|XR_010084057.1|
+			gene	LOC134568765
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568765
+678525	736621	gene
+			gene	TAB1
+			gene_desc	TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+			db_xref	GeneID:134568097
+678525	678589	mRNA
+686387	686514
+700808	700961
+702337	702423
+711742	711880
+714671	714784
+715914	716025
+716459	716603
+721304	721526
+721621	721774
+734304	736621
+			product	TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+			transcript_id	ref|XM_063426391.1|
+			gene	TAB1
+			db_xref	GeneID:134568097
+678557	678589	CDS
+686387	686514
+700808	700961
+702337	702423
+711742	711880
+714671	714784
+715914	716025
+716459	716603
+721304	721526
+721621	721774
+734304	734514
+			product	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+			protein_id	ref|XP_063282461.1|
+			gene	TAB1
+			db_xref	GeneID:134568097
+799366	884035	gene
+			gene	MGAT3
+			gene_desc	beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase
+			db_xref	GeneID:134568098
+799366	799640	mRNA
+879599	884035
+			product	beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase, transcript variant X2
+			transcript_id	ref|XM_063426394.1|
+			gene	MGAT3
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568098
+835476	835586	mRNA
+879599	884035
+			product	beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase, transcript variant X1
+			transcript_id	ref|XM_063426393.1|
+			gene	MGAT3
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568098
+879600	881114	CDS
+			product	beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase
+			protein_id	ref|XP_063282463.1|
+			gene	MGAT3
+			db_xref	GeneID:134568098
+879600	881114	CDS
+			product	beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase
+			protein_id	ref|XP_063282464.1|
+			gene	MGAT3
+			db_xref	GeneID:134568098
+992382	992623	gene
+			gene	LOC134568100
+			gene_desc	mitochondrial ribosome and complex I assembly factor AltMIEF1
+			db_xref	GeneID:134568100
+992382	992623	mRNA
+			product	mitochondrial ribosome and complex I assembly factor AltMIEF1
+			transcript_id	ref|XM_063426397.1|
+			gene	LOC134568100
+			db_xref	GeneID:134568100
+992382	992594	CDS
+			product	mitochondrial ribosome and complex I assembly factor AltMIEF1
+			protein_id	ref|XP_063282467.1|
+			gene	LOC134568100
+			db_xref	GeneID:134568100
+993221	1014137	gene
+			gene	MIEF1
+			gene_desc	mitochondrial elongation factor 1
+			db_xref	GeneID:134568099
+993221	993391	mRNA
+994220	994400
+994884	995137
+1009736	1009910
+1013905	1014137
+			product	mitochondrial elongation factor 1, transcript variant X2
+			transcript_id	ref|XM_063426396.1|
+			gene	MIEF1
+			db_xref	GeneID:134568099
+993221	993391	mRNA
+994220	994400
+994884	995137
+1009736	1011148
+			product	mitochondrial elongation factor 1, transcript variant X1
+			transcript_id	ref|XM_063426395.1|
+			gene	MIEF1
+			db_xref	GeneID:134568099
+993248	993391	CDS
+994220	994400
+994884	995137
+1009736	1009910
+1013905	1013984
+			product	mitochondrial dynamics protein MIEF1 isoform X2
+			protein_id	ref|XP_063282466.1|
+			gene	MIEF1
+			db_xref	GeneID:134568099
+993248	993391	CDS
+994220	994400
+994884	995137
+1009736	1010548
+			product	mitochondrial dynamics protein MIEF1 isoform X1
+			protein_id	ref|XP_063282465.1|
+			gene	MIEF1
+			db_xref	GeneID:134568099
+1095869	1098973	gene
+			gene	ATF4
+			gene_desc	activating transcription factor 4
+			db_xref	GeneID:134568101
+1095869	1096140	mRNA
+1097482	1097781
+1098043	1098973
+			product	activating transcription factor 4
+			transcript_id	ref|XM_063426398.1|
+			gene	ATF4
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134568101
+1097574	1097781	CDS
+1098043	1098866
+			product	cyclic AMP-dependent transcription factor ATF-4
+			protein_id	ref|XP_063282468.1|
+			gene	ATF4
+			db_xref	GeneID:134568101
+1139899	1135438	gene
+			gene	RPS19BP1
+			gene_desc	ribosomal protein S19 binding protein 1
+			db_xref	GeneID:134568766
+1139899	1139790	mRNA
+1137607	1137446
+1137131	1137034
+1135822	1135438
+			product	ribosomal protein S19 binding protein 1
+			transcript_id	ref|XM_063427427.1|
+			gene	RPS19BP1
+			db_xref	GeneID:134568766
+1139844	1139790	CDS
+1137607	1137446
+1137131	1137034
+1135822	1135682
+			product	active regulator of SIRT1
+			protein_id	ref|XP_063283497.1|
+			gene	RPS19BP1
+			db_xref	GeneID:134568766
+

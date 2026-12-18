@@ -1,0 +1,383 @@
+>Feature ref|NC_071099.1|
+434593	435523	gene
+			gene	LOC128471959
+			gene_desc	uncharacterized LOC128471959
+			db_xref	GeneID:128471959
+434593	434666	ncRNA
+434898	434965
+435205	435523
+			ncRNA_class	lncRNA
+			product	uncharacterized LOC128471959
+			transcript_id	ref|XR_008346137.1|
+			gene	LOC128471959
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471959
+623765	609900	gene
+			gene	LOC128471822
+			gene_desc	dual specificity protein phosphatase 3-like
+			db_xref	GeneID:128471822
+623765	623644	mRNA
+613187	612961
+612715	612681
+610136	609900
+			product	dual specificity protein phosphatase 3-like
+			transcript_id	ref|XM_053453800.1|
+			gene	LOC128471822
+			db_xref	GeneID:128471822
+623765	623644	CDS
+613187	612961
+612715	612681
+610136	609900
+			product	dual specificity protein phosphatase 3-like
+			protein_id	ref|XP_053309775.1|
+			gene	LOC128471822
+			db_xref	GeneID:128471822
+667487	782205	gene
+			gene	DHX8
+			gene_desc	DEAH-box helicase 8
+			db_xref	GeneID:128471668
+667487	667582	mRNA
+670071	670191
+670927	671012
+671172	671244
+683285	683370
+687001	687110
+687361	687645
+695097	695241
+705515	705715
+713204	713291
+713771	713868
+715815	715962
+727887	728068
+729419	729613
+735216	735401
+741048	741258
+744555	744736
+747661	747801
+751742	751897
+764823	764960
+766591	766719
+775686	775882
+780139	780318
+780847	782205
+			product	DEAH-box helicase 8
+			transcript_id	ref|XM_053453632.1|
+			gene	DHX8
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471668
+670098	670191	CDS
+670927	671012
+671172	671244
+683285	683370
+687001	687110
+687361	687645
+695097	695241
+705515	705715
+713204	713291
+713771	713868
+715815	715962
+727887	728068
+729419	729613
+735216	735401
+741048	741258
+744555	744736
+747661	747801
+751742	751897
+764823	764960
+766591	766719
+775686	775882
+780139	780318
+780847	781066
+			product	ATP-dependent RNA helicase DHX8
+			protein_id	ref|XP_053309607.1|
+			gene	DHX8
+			db_xref	GeneID:128471668
+965649	865447	gene
+			gene	IFI35
+			gene_desc	interferon induced protein 35
+			db_xref	GeneID:128471670
+965649	965517	mRNA
+959485	959327
+957774	957667
+948596	948449
+948222	948119
+905270	905087
+893202	893096
+866050	865447
+			product	interferon induced protein 35
+			transcript_id	ref|XM_053453633.1|
+			gene	IFI35
+			db_xref	GeneID:128471670
+959467	959327	CDS
+957774	957667
+948596	948449
+948222	948119
+905270	905087
+893202	893096
+866050	865856
+			product	interferon-induced 35 kDa protein
+			protein_id	ref|XP_053309608.1|
+			gene	IFI35
+			db_xref	GeneID:128471670
+1068646	1068538	gene
+			gene	LOC128472147
+			gene_desc	uncharacterized LOC128472147
+			pseudo
+			db_xref	GeneID:128472147
+1068646	1068538	exon
+			gene	LOC128472147
+			inference	COORDINATES: nucleotide motif:Rfam:14.6:RF00001
+			inference	COORDINATES: profile:INFERNAL:1.1.1
+			db_xref	GeneID:128472147
+			db_xref	RFAM:RF00001
+1078936	1125028	gene
+			gene	RUNDC1
+			gene_desc	RUN domain containing 1
+			db_xref	GeneID:128471933
+1078936	1079353	mRNA
+1114575	1114733
+1119161	1119359
+1120541	1120624
+1123308	1125028
+			product	RUN domain containing 1
+			transcript_id	ref|XM_053453929.1|
+			gene	RUNDC1
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471933
+1078952	1079353	CDS
+1114575	1114733
+1119161	1119359
+1120541	1120624
+1123308	1124173
+			product	RUN domain-containing protein 1
+			protein_id	ref|XP_053309904.1|
+			gene	RUNDC1
+			db_xref	GeneID:128471933
+1203987	1214320	gene
+			gene	RPL27
+			gene_desc	ribosomal protein L27
+			db_xref	GeneID:128471941
+1203987	1204053	mRNA
+1204599	1204681
+1205162	1205331
+1213694	1213804
+1213893	1214093
+1214125	1214320
+			product	ribosomal protein L27
+			transcript_id	ref|XM_053453937.1|
+			gene	RPL27
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471941
+1204601	1204681	CDS
+1205162	1205331
+1213694	1213804
+1213893	1213941
+			product	60S ribosomal protein L27
+			protein_id	ref|XP_053309912.1|
+			gene	RPL27
+			db_xref	GeneID:128471941
+1299937	1226604	gene
+			gene	LOC128471945
+			gene_desc	uncharacterized LOC128471945
+			db_xref	GeneID:128471945
+1299937	1299866	ncRNA
+1226729	1226604
+			ncRNA_class	lncRNA
+			product	uncharacterized LOC128471945
+			transcript_id	ref|XR_008346134.1|
+			gene	LOC128471945
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471945
+1270521	1246115	gene
+			gene	PTGES3L
+			gene_desc	prostaglandin E synthase 3 like
+			db_xref	GeneID:128471940
+1270521	1270399	mRNA
+1269281	1269168
+1254029	1253963
+1252875	1252777
+1249770	1249681
+1247009	1246947
+1246396	1246366
+1246204	1246115
+			product	prostaglandin E synthase 3 like
+			transcript_id	ref|XM_053453936.1|
+			gene	PTGES3L
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471940
+1270403	1270399	CDS
+1269281	1269168
+1254029	1253963
+1252875	1252777
+1249770	1249681
+1247009	1246947
+1246396	1246385
+			product	putative protein PTGES3L
+			protein_id	ref|XP_053309911.1|
+			gene	PTGES3L
+			db_xref	GeneID:128471940
+1310366	1447973	gene
+			gene	AARSD1
+			gene_desc	alanyl-tRNA synthetase domain containing 1
+			db_xref	GeneID:128471935
+1310366	1310509	mRNA
+1337157	1337260
+1372538	1372666
+1373561	1373720
+1376074	1376131
+1379465	1379621
+1379730	1379846
+1380942	1381072
+1383011	1383077
+1387970	1388061
+1408503	1408557
+1444405	1444499
+1447820	1447973
+			product	alanyl-tRNA synthetase domain containing 1
+			transcript_id	ref|XM_053453932.1|
+			gene	AARSD1
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471935
+1337222	1337260	CDS
+1372538	1372666
+1373561	1373720
+1376074	1376131
+1379465	1379621
+1379730	1379846
+1380942	1381072
+1383011	1383077
+1387970	1388061
+1408503	1408557
+1444405	1444499
+1447820	1447958
+			product	alanyl-tRNA editing protein Aarsd1
+			protein_id	ref|XP_053309907.1|
+			gene	AARSD1
+			db_xref	GeneID:128471935
+1483957	1488251	gene
+			gene	LOC128471943
+			gene_desc	uncharacterized LOC128471943
+			db_xref	GeneID:128471943
+1483957	1484251	ncRNA
+1488001	1488251
+			ncRNA_class	lncRNA
+			product	uncharacterized LOC128471943
+			transcript_id	ref|XR_008346132.1|
+			gene	LOC128471943
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471943
+1573363	1565887	gene
+			gene	LOC128471937
+			gene_desc	glucose-6-phosphatase catalytic subunit 1-like
+			db_xref	GeneID:128471937
+1573363	1573053	mRNA
+1568826	1568717
+1568091	1567983
+1567759	1567644
+1567176	1565887
+			product	glucose-6-phosphatase catalytic subunit 1-like
+			transcript_id	ref|XM_053453934.1|
+			gene	LOC128471937
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471937
+1573270	1573053	CDS
+1568826	1568717
+1568091	1567983
+1567759	1567644
+1567176	1566668
+			product	glucose-6-phosphatase catalytic subunit 1-like
+			protein_id	ref|XP_053309909.1|
+			gene	LOC128471937
+			db_xref	GeneID:128471937
+1620702	1624429	gene
+			gene	LOC128471936
+			gene_desc	glucose-6-phosphatase catalytic subunit 1-like
+			db_xref	GeneID:128471936
+1620702	1621008	mRNA
+1621749	1621858
+1622266	1622371
+1623317	1623432
+1623917	1624429
+			product	glucose-6-phosphatase catalytic subunit 1-like
+			transcript_id	ref|XM_053453933.1|
+			gene	LOC128471936
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471936
+1620779	1621008	CDS
+1621749	1621858
+1622266	1622371
+1623317	1623432
+1623917	1624428
+			product	glucose-6-phosphatase catalytic subunit 1-like
+			protein_id	ref|XP_053309908.1|
+			gene	LOC128471936
+			db_xref	GeneID:128471936
+1628782	1629536	gene
+			gene	LOC128471944
+			gene_desc	uncharacterized LOC128471944
+			db_xref	GeneID:128471944
+1628782	1628863	ncRNA
+1628915	1629536
+			ncRNA_class	lncRNA
+			product	uncharacterized LOC128471944
+			transcript_id	ref|XR_008346133.1|
+			gene	LOC128471944
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471944
+1701485	1651464	gene
+			gene	LOC128471931
+			gene_desc	membrane primary amine oxidase-like
+			db_xref	GeneID:128471931
+1701485	1699811	mRNA
+1663337	1663052
+1652511	1652382
+1651876	1651464
+			product	membrane primary amine oxidase-like
+			transcript_id	ref|XM_053453928.1|
+			gene	LOC128471931
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471931
+1701395	1699811	CDS
+1663337	1663052
+1652511	1652382
+1651876	1651589
+			product	membrane primary amine oxidase-like
+			protein_id	ref|XP_053309903.1|
+			gene	LOC128471931
+			db_xref	GeneID:128471931
+1787398	1735407	gene
+			gene	PSME3
+			gene_desc	proteasome activator subunit 3
+			db_xref	GeneID:128471938
+1787398	1787280	mRNA
+1779701	1779669
+1774729	1774667
+1774586	1774482
+1769258	1769210
+1763648	1763536
+1755813	1755745
+1750908	1750841
+1750717	1750663
+1745280	1745194
+1735891	1735407
+			product	proteasome activator subunit 3
+			transcript_id	ref|XM_053453935.1|
+			gene	PSME3
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:128471938
+1787321	1787280	CDS
+1779701	1779669
+1774729	1774667
+1774586	1774482
+1769258	1769210
+1763648	1763536
+1755813	1755745
+1750908	1750841
+1750717	1750663
+1745280	1745194
+1735891	1735811
+			product	proteasome activator complex subunit 3
+			protein_id	ref|XP_053309910.1|
+			gene	PSME3
+			db_xref	GeneID:128471938
+

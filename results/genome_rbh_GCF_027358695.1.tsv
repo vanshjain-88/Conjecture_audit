@@ -1,0 +1,42 @@
+query	scaffold	start	end	fwd_bits	reverse_best_hit	rev_bits	ortholog
+VAT1	NC_071091.1	71753440	71754324	92	prostaglandin reductase 3	526	no
+VAT1	NC_071096.1	32083569	32083859	80	synaptic vesicle membrane protein VAT-1 homolog-like	241	no
+PALB2	NC_071093.1	42607345	42612814	556	partner and localizer of BRCA2 isoform X1	630	YES
+TOPBP1	NC_071091.1	31047168	31072916	2154	DNA topoisomerase 2-binding protein 1 isoform X3	2372	YES
+DHX8	NC_071099.1	6487454	6581062	1878	uncharacterized protein LOC142481346	198	no
+DHX8	NC_071096.1	34117897	34206705	790	neural-cadherin-like	4189	no
+DHX8	NC_071094.1	43448556	43453369	511	ATP-dependent RNA helicase DHX8	509	YES
+IFI35	NC_071099.1	6665870	6666049	81	interferon-induced 35 kDa protein	91	YES
+RPL27	NC_071099.1	7005158	7013937	214	none	0	no
+RPL27	NC_071091.1	22214307	22214596	88	none	0	no
+EZH1	NC_071099.1	8297434	8383510	923	uncharacterized protein LOC142498008	399	no
+EZH1	NC_071091.1	34909248	34917793	446	histone-lysine N-methyltransferase EZH2 isoform X1	957	no
+EZH1	NC_071098.1	15174418	15174888	80	histone-lysine N-methyltransferase 2B isoform X4	310	no
+VAT1L	NC_071096.1	32075800	32088569	606	synaptic vesicle membrane protein VAT-1 homolog-like	674	no
+RND1	NC_071088.1	110321804	110328044	407	rho-related GTP-binding protein Rho6	476	no
+RND1	NC_071093.1	6885271	6887099	231	rho-related GTP-binding protein RhoE	347	no
+RND1	NC_071089.1	111841266	111841805	181	rho-related GTP-binding protein RhoB	395	no
+RND3	NC_071093.1	6885271	6896262	476	rho-related GTP-binding protein RhoE	516	no
+RND3	NC_071089.1	111841218	111841799	198	rho-related GTP-binding protein RhoB	395	no
+RND3	NC_071094.1	10742535	10743062	170	rho-related GTP-binding protein RhoG-like	382	no
+ARL4A	NC_071091.1	19189900	19190460	362	ADP-ribosylation factor-like protein 4A	373	no
+ARL4A	NC_071099.1	17115671	17118579	275	uncharacterized protein LOC142473142	516	no
+ARL4A	NC_071093.1	31906118	31906648	273	LOW QUALITY PROTEIN: ADP-ribosylation factor-like protein 4C	361	no
+ARL4C	NC_071093.1	31906109	31906645	367	LOW QUALITY PROTEIN: ADP-ribosylation factor-like protein 4C	361	no
+ARL4C	NC_071091.1	19189930	19190457	271	ADP-ribosylation factor-like protein 4A	373	no
+ARL4C	NC_071099.1	17115671	17118579	265	uncharacterized protein LOC142473142	516	no
+SQSTM1	NC_071090.1	19884202	19892154	493	sequestosome-1 isoform X1	540	no
+MEOX2	NC_071099.1	19164490	19237175	669	LOW QUALITY PROTEIN: homeobox protein Hox-B3	1244	no
+MEOX2	NC_071091.1	23021200	23079197	605	homeobox protein Hox-A3-like isoform X1	1359	no
+MEOX2	NC_071091.1	19758748	19793592	472	homeobox protein MOX-2 isoform X1	458	no
+SOSTDC1	NC_071091.1	20007405	20011521	359	sclerostin domain-containing protein 1	369	no
+RND2	NC_071093.1	6885271	6887099	242	rho-related GTP-binding protein RhoE	347	no
+RND2	NC_071089.1	111841212	111841811	188	rho-related GTP-binding protein RhoB	395	no
+RND2	NC_071094.1	10742460	10743038	166	rho-related GTP-binding protein RhoG-like	382	no
+ARL4D	NC_071099.1	17115671	17118579	269	uncharacterized protein LOC142473142	516	no
+ARL4D	NC_071091.1	19189900	19190460	258	ADP-ribosylation factor-like protein 4A	373	no
+ARL4D	NC_071093.1	31906109	31906648	225	LOW QUALITY PROTEIN: ADP-ribosylation factor-like protein 4C	361	no
+MEOX1	NC_071099.1	19164484	19237178	689	LOW QUALITY PROTEIN: homeobox protein Hox-B3	1244	no
+MEOX1	NC_071091.1	23021146	23085932	686	homeobox protein Hox-A3-like isoform X1	1432	no
+MEOX1	NC_071088.1	118087065	118229691	450	homeobox protein Hox-D3-like isoform X1	1080	no
+SOST	NC_071091.1	20007516	20007818	118	sclerostin domain-containing protein 1	259	no

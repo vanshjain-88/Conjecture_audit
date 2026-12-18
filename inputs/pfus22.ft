@@ -1,0 +1,370 @@
+>Feature ref|NC_086322.1|
+242302	47889	gene
+			gene	AARSD1
+			gene_desc	alanyl-tRNA synthetase domain containing 1
+			db_xref	GeneID:134614776
+242302	242248	mRNA
+220129	220001
+215666	215538
+209377	209218
+165826	165769
+157537	157381
+140343	140227
+139320	139190
+126119	126053
+114556	114465
+92021	91967
+66101	66007
+48119	47889
+			product	alanyl-tRNA synthetase domain containing 1, transcript variant X1
+			transcript_id	ref|XM_063458923.1|
+			gene	AARSD1
+			db_xref	GeneID:134614776
+242300	242226	mRNA
+220129	220001
+215666	215538
+209377	209218
+165826	165769
+157537	157381
+140343	140227
+139320	139190
+126119	126053
+114556	114465
+92021	91967
+66101	66007
+48119	47889
+			product	alanyl-tRNA synthetase domain containing 1, transcript variant X2
+			transcript_id	ref|XM_063458924.1|
+			gene	AARSD1
+			db_xref	GeneID:134614776
+220039	220001	CDS
+215666	215538
+209377	209218
+165826	165769
+157537	157381
+140343	140227
+139320	139190
+126119	126053
+114556	114465
+92021	91967
+66101	66007
+48119	47987
+			product	alanyl-tRNA editing protein Aarsd1
+			protein_id	ref|XP_063314993.1|
+			gene	AARSD1
+			db_xref	GeneID:134614776
+220039	220001	CDS
+215666	215538
+209377	209218
+165826	165769
+157537	157381
+140343	140227
+139320	139190
+126119	126053
+114556	114465
+92021	91967
+66101	66007
+48119	47987
+			product	alanyl-tRNA editing protein Aarsd1
+			protein_id	ref|XP_063314994.1|
+			gene	AARSD1
+			db_xref	GeneID:134614776
+230611	232506	gene
+			gene	LOC134566147
+			gene_desc	zinc finger BED domain-containing protein 4-like
+			db_xref	GeneID:134566147
+230611	231960	mRNA
+232090	232506
+			product	zinc finger BED domain-containing protein 4-like
+			transcript_id	ref|XM_063425853.1|
+			gene	LOC134566147
+			db_xref	GeneID:134566147
+230611	231960	CDS
+232090	232506
+			product	zinc finger BED domain-containing protein 4-like
+			protein_id	ref|XP_063281923.1|
+			gene	LOC134566147
+			db_xref	GeneID:134566147
+315434	360162	gene
+			gene	PTGES3L
+			gene_desc	prostaglandin E synthase 3 like
+			db_xref	GeneID:134565749
+315434	315555	mRNA
+319276	319389
+333126	333192
+345905	346003
+347456	347545
+348762	348833
+			product	prostaglandin E synthase 3 like, transcript variant X3
+			transcript_id	ref|XM_063425399.1|
+			gene	PTGES3L
+			db_xref	GeneID:134565749
+315437	315555	mRNA
+319276	319389
+333126	333192
+345905	346003
+347456	347545
+350642	350716
+			product	prostaglandin E synthase 3 like, transcript variant X1
+			transcript_id	ref|XM_063425397.1|
+			gene	PTGES3L
+			db_xref	GeneID:134565749
+315438	315555	mRNA
+319276	319389
+333126	333192
+345905	346003
+347456	347545
+350642	350704
+360036	360162
+			product	prostaglandin E synthase 3 like, transcript variant X2
+			transcript_id	ref|XM_063425398.1|
+			gene	PTGES3L
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134565749
+315551	315555	CDS
+319276	319389
+333126	333192
+345905	346003
+347456	347545
+350642	350704
+360036	360038
+			product	putative protein PTGES3L isoform X2
+			protein_id	ref|XP_063281468.1|
+			gene	PTGES3L
+			db_xref	GeneID:134565749
+315551	315555	CDS
+319276	319389
+333126	333192
+345905	346003
+347456	347545
+350642	350716
+			product	putative protein PTGES3L isoform X1
+			protein_id	ref|XP_063281467.1|
+			gene	PTGES3L
+			db_xref	GeneID:134565749
+315551	315555	CDS
+319276	319389
+333126	333192
+345905	346003
+347456	347545
+348762	348794
+			product	putative protein PTGES3L isoform X3
+			protein_id	ref|XP_063281469.1|
+			gene	PTGES3L
+			db_xref	GeneID:134565749
+389955	431725	gene
+			gene	RUNDC1
+			gene_desc	RUN domain containing 1
+			db_xref	GeneID:134614778
+389955	390627	mRNA
+411170	411328
+417429	417627
+419387	419464
+428911	431725
+			product	RUN domain containing 1
+			transcript_id	ref|XM_063458926.1|
+			gene	RUNDC1
+			db_xref	GeneID:134614778
+390214	390627	CDS
+411170	411328
+417429	417627
+419387	419464
+428911	429776
+			product	RUN domain-containing protein 1
+			protein_id	ref|XP_063314996.1|
+			gene	RUNDC1
+			db_xref	GeneID:134614778
+459338	469507	gene
+			gene	RPL27
+			gene_desc	ribosomal protein L27
+			db_xref	GeneID:134565750
+459338	459424	mRNA
+460174	460256
+466218	466387
+468521	468631
+469400	469507
+			product	ribosomal protein L27
+			transcript_id	ref|XM_063425400.1|
+			gene	RPL27
+			experiment	COORDINATES: polyA evidence [ECO:0006239]
+			db_xref	GeneID:134565750
+460176	460256	CDS
+466218	466387
+468521	468631
+469400	469448
+			product	large ribosomal subunit protein eL27
+			protein_id	ref|XP_063281470.1|
+			gene	RPL27
+			db_xref	GeneID:134565750
+507637	642788	gene
+			gene	IFI35
+			gene_desc	interferon induced protein 35
+			db_xref	GeneID:134614779
+507637	507854	mRNA
+516566	516598
+553205	553279
+566344	566502
+585894	586001
+596806	596950
+597220	597323
+600528	600711
+630713	630819
+642525	642788
+			product	interferon induced protein 35, transcript variant X2
+			transcript_id	ref|XM_063458928.1|
+			gene	IFI35
+			db_xref	GeneID:134614779
+507637	507854	mRNA
+553205	553279
+566344	566502
+585894	586001
+596806	596950
+597220	597323
+600528	600711
+630713	630819
+642525	642788
+			product	interferon induced protein 35, transcript variant X3
+			transcript_id	ref|XM_063458929.1|
+			gene	IFI35
+			db_xref	GeneID:134614779
+508282	508446	mRNA
+516566	516598
+553205	553279
+566344	566502
+585894	586001
+596806	596950
+597220	597323
+600528	600711
+630713	630819
+642525	642788
+			product	interferon induced protein 35, transcript variant X1
+			transcript_id	ref|XM_063458927.1|
+			gene	IFI35
+			db_xref	GeneID:134614779
+508297	508446	CDS
+516566	516598
+553205	553279
+566344	566502
+585894	586001
+596806	596950
+597220	597323
+600528	600711
+630713	630819
+642525	642737
+			product	interferon-induced 35 kDa protein isoform X1
+			protein_id	ref|XP_063314997.1|
+			gene	IFI35
+			db_xref	GeneID:134614779
+516566	516598	CDS
+553205	553279
+566344	566502
+585894	586001
+596806	596950
+597220	597323
+600528	600711
+630713	630819
+642525	642737
+			product	interferon-induced 35 kDa protein isoform X2
+			protein_id	ref|XP_063314998.1|
+			gene	IFI35
+			db_xref	GeneID:134614779
+553238	553279	CDS
+566344	566502
+585894	586001
+596806	596950
+597220	597323
+600528	600711
+630713	630819
+642525	642737
+			product	interferon-induced 35 kDa protein isoform X3
+			protein_id	ref|XP_063314999.1|
+			gene	IFI35
+			db_xref	GeneID:134614779
+703987	869704	gene
+			gene	EZH1
+			gene_desc	enhancer of zeste 1 polycomb repressive complex 2 subunit
+			db_xref	GeneID:134614782
+703987	704145	mRNA
+704751	704853
+721606	721726
+745864	745992
+750683	750802
+761380	761500
+794018	794128
+794769	794933
+796384	796485
+798170	798272
+804264	804427
+827073	827164
+832164	832344
+836441	836637
+837796	837887
+846186	846226
+850536	850661
+850837	851015
+853120	853215
+861118	861199
+865061	865141
+865823	865907
+867087	869704
+			product	enhancer of zeste 1 polycomb repressive complex 2 subunit
+			transcript_id	ref|XM_063458931.1|
+			gene	EZH1
+			db_xref	GeneID:134614782
+704810	704853	CDS
+721606	721726
+745864	745992
+750683	750802
+761380	761500
+794018	794128
+794769	794933
+796384	796485
+798170	798272
+804264	804427
+827073	827164
+832164	832344
+836441	836637
+837796	837887
+846186	846226
+850536	850661
+850837	851015
+853120	853215
+861118	861199
+865061	865141
+865823	865907
+867087	867147
+			product	histone-lysine N-methyltransferase EZH1
+			protein_id	ref|XP_063315001.1|
+			gene	EZH1
+			db_xref	GeneID:134614782
+<1000001	956053	gene
+			gene	CNTNAP1
+			gene_desc	contactin associated protein 1
+			db_xref	GeneID:134614780
+<991124	990933	mRNA
+989693	989475
+988008	987769
+968074	967847
+963489	963362
+962692	962602
+960903	960673
+959961	959917
+957619	956053
+			product	contactin associated protein 1
+			transcript_id	ref|XM_063458930.1|
+			gene	CNTNAP1
+			db_xref	GeneID:134614780
+<991124	990933	CDS
+989693	989475
+988008	987769
+968074	967847
+963489	963362
+962692	962602
+960903	960673
+959961	959917
+957619	957426
+			product	contactin-associated protein 1
+			protein_id	ref|XP_063315000.1|
+			gene	CNTNAP1
+			db_xref	GeneID:134614780
+
