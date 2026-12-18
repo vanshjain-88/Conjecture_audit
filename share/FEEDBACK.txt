@@ -15,4 +15,4 @@ Why it may matter: BRCA1 loss may be a by-product of a segmental deletion rather
 
 Caveats: the S. multiplicata TSA has three partial contigs that reciprocal-map to VAT1, while the S. bombifrons genome has no VAT1 ortholog (unresolved). The junctions have not been checked with raw long reads. Short queries (MEOX1, SOST) are weak tests. I have not searched the literature on NBR1 loss.
 
-Write-up, scripts and BLAST tables, reproducible with one script from public NCBI data: <LINK TO YOUR PUBLIC REPO>
+Write-up, scripts and BLAST tables, reproducible with one script from public NCBI data: https://github.com/vanshjain-88/Conjecture_audit
