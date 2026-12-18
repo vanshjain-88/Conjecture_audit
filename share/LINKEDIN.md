@@ -8,7 +8,7 @@ I also found something the page doesn't mention. BRCA1 didn't disappear alone. I
 
 These are computational checks only, not experimental validation, and some open questions are listed in the write-up. I've sent this to the team through the conjecture's feedback form.
 
-Write-up and fully reproducible code: <LINK>
+Write-up and fully reproducible code: https://doi.org/10.5281/zenodo.25376308
 
 Catalogs like this one are an open invitation to check AI-generated science. A few hours of independent testing went beyond confirming the claim and showed it was bigger than stated.
 

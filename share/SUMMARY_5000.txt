@@ -1,0 +1,38 @@
+Independent check of Claude Conjecture #229
+
+Conjecture: "Spadefoots and mustache toads may have lost BRCA1, a DNA repair gene essential in mice" (https://conjectures.claude.com/genome-gazing/229, Catalog I: Genome Gazing, 17 Dec 2026).
+
+VERDICT: Supported, with one addition. Independent methods confirm that BRCA1 is absent. But BRCA1 is not lost alone. Its conserved neighbouring genes, including the broadly expressed autophagy receptor NBR1, are missing from the same chromosomal segment. In both chromosome-level genomes, the genes flanking that segment are joined directly with no assembly gap, which points to a multi-gene deletion that the conjecture does not mention. Computational checks only, not experimental validation.
+
+METHODS (standard tools, different from the conjecture's custom peptide and Smith-Waterman searches)
+1. NCBI RefSeq annotation of Spea bombifrons (GCF_027358695.1) and Pelobates fuscus (GCF_036172605.1).
+2. tblastn + reciprocal best hit (BLAST+ 2.17.0) against six transcriptome assemblies (TSA) from the claimed lineages, plus an outgroup frog that has BRCA1.
+3. Whole-genome tblastn against both genomes, with paralogs as decoys and every hit locus searched back against the Ascaphus truei RefSeq proteome (52,103 proteins).
+4. Synteny and assembly-gap inspection of the BRCA1 region.
+Controls: outgroup Bombina pachypus TSA (GJVZ01); flanking and DNA-repair genes as positives; shuffled BRCA1 and NBR1 proteins as negatives.
+
+RESULTS
+1. NCBI annotation agrees with the conjecture. Neither genome has BRCA1, including under LOC names. BARD1 is present in P. fuscus and absent in S. bombifrons, matching the conjecture. PALB2, TOPBP1, BRCA2, TP53BP1 (53BP1) and RNF168 are present in both. Ascaphus and Xenopus have all of these genes.
+
+2. The neighbouring genes are missing too. In humans (17q21.31) BRCA1 sits in the block IFI35-VAT1-RND2-BRCA1-NBR1-TMEM106A-ARL4D-DHX8-ETV4-MEOX1-SOST. In Ascaphus (NC_134505.1) these genes share one chromosome. Neither spadefoot annotation contains VAT1, RND2, NBR1, TMEM106A, ARL4D, ETV4, MEOX1 or SOST, while their paralogs (VAT1L, ETV1/5, MEOX2, SOSTDC1) are present.
+Gap-free junctions: on S. bombifrons NC_071099.1, IFI35 (6.67-6.77 Mb) sits next to DHX8 (6.47-6.58 Mb) with no N-gap. In Ascaphus that interval is about 3.5 Mb and contains NBR1, BRCA1 and ARL4D. On P. fuscus NC_086322.1, IFI35 runs directly into EZH1 (a 1 Mb window with zero Ns), and DHX8 sits on another chromosome as a short locus of about 5 kb.
+
+3. Whole-genome search: neither genome has any hit (e <= 1e-10) for BRCA1, NBR1 or the shuffled controls. Hits for VAT1, RND2, ARL4D, MEOX1 and SOST all reciprocal-map to paralogs (VAT1L/PTGR3, RhoE/B/G, ARL4A/C, Hox, SOSTDC1). PALB2 and TOPBP1 are recovered as reciprocal best hits in both genomes.
+
+4. RNA: BRCA1 and NBR1 are absent from all six TSAs: Spea multiplicata, Scaphiopus couchii, Pelobates cultripes, Leptobrachium boringii, Megophrys sangzhiensis and Scutiger. The outgroup Bombina has both (NBR1 at 100% coverage). RND2, ARL4D and SOST are found only in Bombina. Control genes are found in all seven: DHX8 (a flanking gene) by reciprocal best hit, and TOPBP1, ACTB and GAPDH by forward search. Shuffled controls give no hits. NBR1 is expressed in almost every tissue, so its absence argues against a tissue-sampling explanation.
+
+WHY IT MATTERS
+- The core claim, that BRCA1 is absent, holds up.
+- The loss appears to be part of a segmental deletion that also removed NBR1, RND2 and ARL4D, and probably SOST and MEOX1. BRCA1 loss may be a by-product of losing the block rather than a loss specific to BRCA1.
+- Loss of NBR1, a conserved selective-autophagy receptor, is notable in itself.
+- Breakpoints differ (IFI35-DHX8 in Spea, IFI35-EZH1 in Pelobates), which bears on whether the lineages lost the gene independently. Mapping the Leptobrachium breakpoint would test this.
+
+CAVEATS
+- The S. multiplicata TSA has three partial contigs that reciprocal-map to VAT1, but the S. bombifrons genome has no VAT1 (unresolved). This does not affect BRCA1 or NBR1.
+- The junctions have not been checked with raw long reads.
+- Short queries (MEOX1, SOST, RPL27, IFI35) give weak tests.
+- Transcriptome absence only counts alongside the genome evidence.
+- The literature has not been searched for prior reports of NBR1 or block loss.
+
+REPRODUCE
+All inputs are public NCBI data. ./fetch_data.sh downloads everything (about 6 GB) and reruns every step. Code and results: https://doi.org/10.5281/zenodo.25376308 (GitHub: https://github.com/vanshjain-88/Conjecture_audit)

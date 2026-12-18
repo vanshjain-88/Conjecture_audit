@@ -9,10 +9,10 @@ Using standard tools that differ from the custom peptide and Smith-Waterman sear
 
 3. The flanks are joined with no assembly gap. On S. bombifrons NC_071099.1, IFI35 (about 6.67-6.77 Mb) lies next to DHX8 (6.47-6.58 Mb) with no N run between them. In Ascaphus (NC_134505.1) that interval is about 3.5 Mb and contains NBR1, BRCA1 and ARL4D. On P. fuscus NC_086322.1, IFI35 runs directly into EZH1 (a 1 Mb window with zero Ns), and DHX8 sits on another chromosome.
 
-4. NBR1 is absent from RNA in all six lineages. tblastn plus reciprocal best hit against TSAs GKIA01 (Spea multiplicata), GHBO01 (Scaphiopus couchii), GHBH01 (Pelobates cultripes), GEGK01 (Leptobrachium boringii), GEGL01 (Megophrys sangzhiensis) and GHWT01 (Scutiger) finds no BRCA1 and no NBR1. The outgroup Bombina pachypus TSA (GJVZ01) has both (NBR1 at 100% query coverage). DHX8, IFI35 and PALB2 are detected in all of them. Because NBR1 is expressed in almost every tissue, its absence argues against a tissue-sampling explanation.
+4. NBR1 is absent from RNA in all six lineages. tblastn plus reciprocal best hit against TSAs GKIA01 (Spea multiplicata), GHBO01 (Scaphiopus couchii), GHBH01 (Pelobates cultripes), GEGK01 (Leptobrachium boringii), GEGL01 (Megophrys sangzhiensis) and GHWT01 (Scutiger) finds no BRCA1 and no NBR1. The outgroup Bombina pachypus TSA (GJVZ01) has both (NBR1 at 100% query coverage). Control genes are detected in all six: DHX8 (a flanking gene) by reciprocal best hit, and TOPBP1, ACTB and GAPDH by forward search. Because NBR1 is expressed in almost every tissue, its absence argues against a tissue-sampling explanation.
 
 Why it may matter: BRCA1 loss may be a by-product of a segmental deletion rather than a loss specific to BRCA1, and NBR1 loss would be notable in its own right. The breakpoints differ between Spea and Pelobates, which bears on the page's "three lineages" framing.
 
 Caveats: the S. multiplicata TSA has three partial contigs that reciprocal-map to VAT1, while the S. bombifrons genome has no VAT1 ortholog (unresolved). The junctions have not been checked with raw long reads. Short queries (MEOX1, SOST) are weak tests. I have not searched the literature on NBR1 loss.
 
-Write-up, scripts and BLAST tables, reproducible with one script from public NCBI data: https://github.com/vanshjain-88/Conjecture_audit
+Write-up, scripts and BLAST tables, reproducible with one script from public NCBI data: https://doi.org/10.5281/zenodo.25376308 (GitHub: https://github.com/vanshjain-88/Conjecture_audit)

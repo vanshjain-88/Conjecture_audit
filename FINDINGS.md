@@ -73,7 +73,10 @@ as reciprocal best hits in both genomes, and DHX8 and IFI35 in at least one locu
 | NBR1 | yes (100% cov.) | – | – | – | – | – | – |
 | RND2, ARL4D, SOST | yes | – | – | – | – | – | – |
 | VAT1 | yes | yes (partial) | – | – | – | – | – |
-| DHX8, IFI35, PALB2, TOPBP1 | yes | yes | yes | yes | yes | yes | yes |
+| DHX8 (flanking control) | yes | yes | yes | yes | yes (DHX8-like) | yes | yes |
+| IFI35 | yes | yes | paralog only (NMI) | yes | yes | yes | yes |
+| PALB2 | yes | yes | yes | not confirmed | yes | yes | yes |
+| TOPBP1, ACTB, GAPDH (forward search only) | yes | yes | yes | yes | yes | yes | yes |
 | shuffled BRCA1 / NBR1 | – | – | – | – | – | – | – |
 
 NBR1 is expressed in almost every tissue in vertebrates, so its absence from six independent
